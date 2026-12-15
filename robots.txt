@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://naeemzulfiqar.vercel.app/sitemap.xml
