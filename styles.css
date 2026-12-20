@@ -8,3 +8,35 @@
 .skip-link:focus{transform:translateY(0)}
 a:focus-visible,button:focus-visible{outline:3px solid #075bea;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Selected projects portfolio */
+.portfolio{padding-top:34px;padding-bottom:34px;background:#f7f9fc}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.project-card{background:#fff;border:1px solid #e3e9f2;border-radius:14px;overflow:hidden;box-shadow:0 5px 20px #0b24400a;transition:transform .2s ease,box-shadow .2s ease}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #0b244012}
+.project-visual{height:155px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.visual-itzkeyde{background:#08090c;color:#fff;flex-direction:column;gap:8px}
+.project-mark{font-size:30px;font-weight:900;letter-spacing:5px}
+.visual-books{background:linear-gradient(135deg,#171717,#343434);color:#fff}
+.book-cover{width:112px;height:128px;background:#e8e3d9;color:#171717;padding:20px 10px;font-size:15px;line-height:1.1;font-weight:900;letter-spacing:1px;box-shadow:9px 8px 0 #0006;transform:rotate(-5deg)}
+.book-cover small{display:block;font-size:7px;letter-spacing:2px;margin-top:20px}
+.visual-dot{background:#f0eee9;color:#111}
+.dot-symbol{font-size:120px;font-weight:900;line-height:.5;margin-top:-24px}
+.visual-search{background:#101820;color:#fff}
+.search-word{font-size:27px;font-weight:800;letter-spacing:-1.5px}
+.search-word span{color:#5eb7ff}
+.visual-hikeyde{background:#07150e;color:#b4ff55}
+.hikeyde-mark{font-size:34px;font-weight:900;letter-spacing:-2px}
+.hikeyde-mark span{color:#fff}
+.visual-wire{background:#e8edf2;color:#111}
+.wire-mark{font-size:30px;font-weight:900;line-height:.9;letter-spacing:-1px}
+.wire-mark span{color:#075bea}
+.visual-caption{position:absolute;bottom:13px;left:16px;font-size:8px;letter-spacing:2px;font-weight:700;opacity:.72}
+.project-info{padding:15px 16px 16px;display:flex;flex-direction:column;justify-content:space-between;min-height:151px}
+.project-type{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.project-info h3{font-size:18px;letter-spacing:-.5px;margin:5px 0}
+.project-info p{font-size:12px;line-height:1.5;color:#667080;margin:0 0 13px}
+.project-info>a{font-size:12px;font-weight:800;color:var(--blue);width:max-content}
+.portfolio-note{font-size:11px;color:#697386;margin:14px 0 0}
+@media(max-width:1000px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.portfolio{padding:28px 6%}.portfolio-grid{grid-template-columns:1fr;gap:13px}.project-visual{height:165px}.project-info{min-height:138px}}
